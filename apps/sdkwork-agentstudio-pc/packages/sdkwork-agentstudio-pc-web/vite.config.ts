@@ -131,7 +131,7 @@ export default defineConfig(({ mode }) => {
       tailwindcss(),
     ],
     resolve: {
-      dedupe: [...CLAW_VITE_DEDUPE_PACKAGES],
+      dedupe: [...CLAW_VITE_DEDUPE_PACKAGES, 'react', 'react-dom'],
       alias: [
         { find: '@sdkwork/auth-runtime-pc-react', replacement: sdkworkAuthRuntimePcReactEntry },
         { find: '@sdkwork/auth-pc-react/auth-service', replacement: sdkworkAuthPcReactAuthServiceEntry },
