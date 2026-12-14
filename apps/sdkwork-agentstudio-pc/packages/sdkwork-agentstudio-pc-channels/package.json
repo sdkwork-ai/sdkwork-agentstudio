@@ -12,7 +12,6 @@
     "@types/react-dom": "^19.2.3",
     "lucide-react": "^1.7.0",
     "qrcode": "^1.5.4",
-    "react": "^19.2.4",
     "react-i18next": "^17.0.2"
   },
   "exports": {
@@ -21,5 +20,8 @@
       "import": "./src/index.ts",
       "default": "./src/index.ts"
     }
+  },
+  "peerDependencies": {
+    "react": "^19.3.0"
   }
 }
