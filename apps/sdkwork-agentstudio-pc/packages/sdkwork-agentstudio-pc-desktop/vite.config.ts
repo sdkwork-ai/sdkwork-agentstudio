@@ -87,7 +87,7 @@ export default defineConfig(({ command, mode }) => {
   );
   const sdkworkAuthRuntimePcReactEntry = path.resolve(
     canonicalWorkspaceRootDir,
-    '../sdkwork-iam/apps/sdkwork-iam-pc/packages/sdkwork-auth-runtime-pc-react/src/index.ts',
+    '../sdkwork-iam/apps/sdkwork-iam-pc/packages/sdkwork-auth-runtime-pc-react/src',
   );
   const sdkworkAuthPcReactAuthServiceEntry = path.resolve(
     canonicalWorkspaceRootDir,
