@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.oem.surface-config-set",
+  "oem": {
+    "key": "aidaxuesheng",
+    "domain": "aidaxuesheng.com",
+    "bindingSha256": "67bd7f0d81c82bc0ba3cacd72c5e886a08d79abe540dfb0cbedbc05296435be6",
+    "bindingPath": "etc/oem/aidaxuesheng/oem.json"
+  },
+  "files": [
+    {
+      "file": "aidaxuesheng.com.sdkwork-agentstudio-pc.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "cb027e64fa0c523a11dac0963762eb77064041d530ec32087afa4842bf6e5da1",
+      "surfaceId": "sdkwork-agentstudio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-agentstudio-pc.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "ab2e7f55cc19df10533f188f8b6f583b0ca07d8fa8ba855cf77bb89203344300",
+      "surfaceId": "sdkwork-agentstudio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-agentstudio-pc.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "32b308ea0ac5d6889041d126864580025744a87f0a9bf26227317116fb9610cf",
+      "surfaceId": "sdkwork-agentstudio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-agentstudio-pc.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "a2481cc1fe8335307cf9bae774c12c9e4eb48660128781b5bfb195e0000c799e",
+      "surfaceId": "sdkwork-agentstudio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-agentstudio-pc.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "8b536ca4ac4f9ed3ebb9a853150577434049ccc15d8aecc2d87fab0cce49aad5",
+      "surfaceId": "sdkwork-agentstudio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-agentstudio-pc.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "304fd6bc7b8cda98c01aeda66dc46f8a5f81f4f8da3b59343ca14d13925d4931",
+      "surfaceId": "sdkwork-agentstudio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-agentstudio-pc.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "29b961fdff32472e4299460aa39376625616824d00f173b5725f2007353d62c0",
+      "surfaceId": "sdkwork-agentstudio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-agentstudio-pc.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "1d242d8d9cbd472d0f3b4e182a4a16385dcebe3891cd705f79b95afcca4cb6b2",
+      "surfaceId": "sdkwork-agentstudio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-agentstudio-pc.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "c008c7c98da7874d78e950c88cc62afa8a4e1f4a08b3d57289f73b2fde8296db",
+      "surfaceId": "sdkwork-agentstudio-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-agentstudio-pc.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "d6c30b5922e3966d8ec993534c8346a46688e1e213aa9c2cd430928fb96a5156",
+      "surfaceId": "sdkwork-agentstudio-pc"
+    }
+  ]
+}
