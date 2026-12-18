@@ -148,5 +148,7 @@ allowBuilds:
   "@parcel/watcher": true
   unrs-resolver: true
 overrides:
+  "@sdkwork/sdk-common": workspace:*
   react: 19.3.1
   react-dom: 19.3.1
+linkWorkspacePackages: true
