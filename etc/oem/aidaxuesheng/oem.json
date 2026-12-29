@@ -75,8 +75,8 @@
   },
   "surfaces": {
     "sdkwork-agentstudio-pc": {
-      "deployApplicationId": "390912769844580352",
-      "deployApplicationUuid": "10f3648f-bf9f-4614-b357-b9a5ced6d096"
+      "deployApplicationId": "396337208128180226",
+      "deployApplicationUuid": "bd8db6f4-bb26-4bf4-a7f7-6aa8d3148774"
     }
   },
   "tokens": {
@@ -86,7 +86,7 @@
     "ownershipScope": "TENANT"
   },
   "repository": {
-    "deployApplicationId": "390912769513230336",
-    "deployApplicationUuid": "b6701c64-d6e3-4f63-a0a7-929cb9bf5806"
+    "deployApplicationId": "396337205133447170",
+    "deployApplicationUuid": "e7cdb978-70bf-4090-bed3-ee3c65bc94bd"
   }
 }
