@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "standard": "OPEN_LIBS_SPEC.md",
+  "repository": "sdkwork-agentstudio",
+  "exceptions": [
+    {
+      "path": "apps/sdkwork-agentstudio-pc/packages/sdkwork-agentstudio-pc-ui/src/components/channelCatalogMeta.ts",
+      "capability": "ui.slack.console-link",
+      "providers": [
+        "slack"
+      ],
+      "reason": "The channel catalog shows an operator link to Slack's public app console; no Slack API call or SDK is used.",
+      "owner": "sdkwork-agentstudio maintainers",
+      "expires": "2027-03-31",
+      "replacement": "Keep the display-only external console link."
+    }
+  ]
+}
