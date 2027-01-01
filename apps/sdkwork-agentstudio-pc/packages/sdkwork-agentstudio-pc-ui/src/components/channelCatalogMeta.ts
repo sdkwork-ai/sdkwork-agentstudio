@@ -1,3 +1,4 @@
+import { DISPLAY_LINKS } from '../generated/displayLinks.generated';
 export interface ChannelOfficialLink {
   href: string;
   label: string;
@@ -149,7 +150,7 @@ const channelCatalogMetaMap: Record<string, ChannelCatalogMeta> = {
       'border-rose-200/80 bg-gradient-to-br from-rose-50 to-orange-100 text-rose-700 dark:border-rose-500/20 dark:from-rose-500/15 dark:to-orange-500/15 dark:text-rose-200',
     regions: ['global'],
     officialLink: {
-      href: 'https://api.slack.com/apps', // open-libs-exception: display-only provider console link; see specs/open-libs-exceptions.json
+      href: DISPLAY_LINKS.SLACK_APP_CONSOLE_URL,
       label: 'Slack API Apps',
     },
   },
