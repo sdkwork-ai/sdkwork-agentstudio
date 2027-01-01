@@ -17,7 +17,7 @@
     "identifiers": {
       "packageName": null,
       "bundleId": null,
-      "desktopAppId": "com.sdkwork.agent.studio.desktop",
+      "desktopAppId": "com.sdkwork.agentstudio",
       "containerImage": "registry.sdkwork.com/apps/sdkwork-agentstudio"
     }
   },
