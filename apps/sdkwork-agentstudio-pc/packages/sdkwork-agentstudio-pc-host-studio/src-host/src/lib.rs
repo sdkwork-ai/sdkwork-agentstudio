@@ -10,6 +10,7 @@ use reqwest::Client;
 use sdkwork_agentstudio_host_core::openclaw_control_plane::{
     OpenClawControlPlane, OpenClawGatewayInvokeRequest as ControlPlaneOpenClawGatewayInvokeRequest,
 };
+use sdkwork_open_model::openai::OPENAI_API_BASE_URL;
 use serde::de::DeserializeOwned;
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Map, Number, Value};
@@ -3685,7 +3686,7 @@ fn default_workbench_llm_providers(_instance: &Value) -> Vec<Value> {
         "id": DEFAULT_OPENCLAW_PROVIDER_ID,
         "name": "OpenAI",
         "provider": "openai",
-        "endpoint": "https://api.openai.com/v1",
+        "endpoint": OPENAI_API_BASE_URL,
         "apiKeySource": "env:OPENAI_API_KEY",
         "status": "configurationRequired",
         "defaultModelId": "gpt-5.4",
@@ -4364,7 +4365,7 @@ fn update_instance_llm_provider_config_in_snapshot(
     let endpoint = update_object
         .get("endpoint")
         .and_then(Value::as_str)
-        .unwrap_or("https://api.openai.com/v1");
+        .unwrap_or(OPENAI_API_BASE_URL);
     let api_key_source = update_object
         .get("apiKeySource")
         .and_then(Value::as_str)
@@ -5380,7 +5381,7 @@ mod tests {
                 "managed-openclaw-primary",
                 "openai",
                 json!({
-                    "endpoint": "https://api.openai.com/v1",
+                    "endpoint": OPENAI_API_BASE_URL,
                     "apiKeySource": "env:OPENAI_API_KEY",
                     "defaultModelId": "gpt-5.4",
                     "reasoningModelId": "o4-mini",

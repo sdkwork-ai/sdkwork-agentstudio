@@ -37,6 +37,7 @@ sdkwork-utils-rust.workspace = true
 sdkwork-agentstudio-service-host.workspace = true
 sdkwork-agentstudio-studio-service-host.workspace = true
 sdkwork-agentstudio-standalone-gateway.workspace = true
+sdkwork-open-model = { path = "../../../../../../sdkwork-open-libs/crates/sdkwork-open-model" }
 sdkwork-local-api-proxy-native.workspace = true
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"

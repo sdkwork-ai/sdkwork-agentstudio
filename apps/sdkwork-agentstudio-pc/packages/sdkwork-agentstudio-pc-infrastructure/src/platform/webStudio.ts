@@ -1,5 +1,6 @@
 import { deepClone } from '@sdkwork/utils/compare';
 import { uuid } from '@sdkwork/utils/id';
+import { MODEL_GATEWAY_ENDPOINTS } from '../generated/modelGatewayEndpoints';
 import {
   DEFAULT_BUNDLED_OPENCLAW_VERSION,
   OPENCLAW_GATEWAY_DEFAULT_BASE_URL,
@@ -821,7 +822,7 @@ function createDefaultWorkbenchSnapshot(
         id: DEFAULT_OPENCLAW_PROVIDER_ID,
         name: 'OpenAI',
         provider: 'openai',
-        endpoint: 'https://api.openai.com/v1',
+        endpoint: MODEL_GATEWAY_ENDPOINTS.OPENAI_API_BASE_URL,
         apiKeySource: '',
         status: 'configurationRequired',
         defaultModelId: 'gpt-5.4',

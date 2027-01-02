@@ -13,6 +13,7 @@ path = "src/lib.rs"
 
 [dependencies]
 sdkwork-agentstudio-service-host.workspace = true
+sdkwork-open-model = { path = "../../../../../../sdkwork-open-libs/crates/sdkwork-open-model" }
 sdkwork-utils-rust.workspace = true
 reqwest = { version = "0.13", default-features = false, features = ["blocking", "json", "rustls"] }
 serde = { version = "1", features = ["derive"] }

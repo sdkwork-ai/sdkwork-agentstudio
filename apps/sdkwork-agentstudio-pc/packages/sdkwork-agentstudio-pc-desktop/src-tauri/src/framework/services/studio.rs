@@ -43,6 +43,7 @@ use sdkwork_agentstudio_server::bootstrap::{
 use sdkwork_local_api_proxy_native::kernel::{
     build_standard_hermes_config_file_path, build_standard_hermes_root_dir,
 };
+use sdkwork_open_model::openai::OPENAI_API_BASE_URL;
 use serde::{de::Error as SerdeDeError, Deserialize, Deserializer, Serialize, Serializer};
 use serde_json::{Map, Number, Value};
 use std::{
@@ -11613,7 +11614,7 @@ mod tests {
                 DEFAULT_INSTANCE_ID,
                 "openai",
                 StudioUpdateInstanceLlmProviderConfigInput {
-                    endpoint: "https://api.openai.com/v1".to_string(),
+                    endpoint: OPENAI_API_BASE_URL.to_string(),
                     api_key_source: "${OPENAI_API_KEY}".to_string(),
                     default_model_id: "gpt-5.4".to_string(),
                     reasoning_model_id: Some("o4-mini".to_string()),
@@ -11785,7 +11786,7 @@ mod tests {
   models: {
     providers: {
       openai: {
-        baseUrl: "https://api.openai.com/v1",
+        baseUrl: "__OPENAI_BASE_URL__",
         models: [
           { id: "gpt-5.4", name: "GPT-5.4" },
           { id: "o4-mini", name: "o4-mini", role: "reasoning" },
@@ -11802,7 +11803,7 @@ mod tests {
       },
     },
   },
-}"#,
+}"#.replace("__OPENAI_BASE_URL__", OPENAI_API_BASE_URL),
         )
         .expect("seed config file");
 
@@ -12038,7 +12039,7 @@ mod tests {
   models: {
     providers: {
       openai: {
-        baseUrl: "https://api.openai.com/v1",
+        baseUrl: "__OPENAI_BASE_URL__",
         models: [
           { id: "gpt-5.4", name: "GPT-5.4" },
           { id: "o4-mini", name: "o4-mini", role: "reasoning" },
@@ -12055,7 +12056,7 @@ mod tests {
       },
     ],
   },
-}"#,
+}"#.replace("__OPENAI_BASE_URL__", OPENAI_API_BASE_URL),
         )
         .expect("seed config file");
 
