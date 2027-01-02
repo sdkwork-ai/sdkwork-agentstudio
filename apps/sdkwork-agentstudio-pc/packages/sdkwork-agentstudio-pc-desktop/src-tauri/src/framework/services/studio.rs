@@ -44,6 +44,7 @@ use sdkwork_local_api_proxy_native::kernel::{
     build_standard_hermes_config_file_path, build_standard_hermes_root_dir,
 };
 use sdkwork_open_model::openai::OPENAI_API_BASE_URL;
+use sdkwork_open_model::openrouter::OPENROUTER_API_BASE_URL;
 use serde::{de::Error as SerdeDeError, Deserialize, Deserializer, Serialize, Serializer};
 use serde_json::{Map, Number, Value};
 use std::{
@@ -11705,7 +11706,7 @@ mod tests {
                 DEFAULT_INSTANCE_ID,
                 "openrouter",
                 StudioUpdateInstanceLlmProviderConfigInput {
-                    endpoint: "https://openrouter.ai/api/v1".to_string(),
+                    endpoint: OPENROUTER_API_BASE_URL.to_string(),
                     api_key_source: "${OPENROUTER_API_KEY}".to_string(),
                     default_model_id: "openrouter/meta-llama/llama-3.1-8b-instruct".to_string(),
                     reasoning_model_id: Some("anthropic/claude-3.7-sonnet".to_string()),
@@ -11793,7 +11794,7 @@ mod tests {
         ],
       },
       openrouter: {
-        baseUrl: "https://openrouter.ai/api/v1",
+        baseUrl: "__OPENROUTER_BASE_URL__",
         models: [
           {
             id: "openrouter/meta-llama/llama-3.1-8b-instruct",
@@ -11803,7 +11804,8 @@ mod tests {
       },
     },
   },
-}"#.replace("__OPENAI_BASE_URL__", OPENAI_API_BASE_URL),
+}"#.replace("__OPENAI_BASE_URL__", OPENAI_API_BASE_URL)
+            .replace("__OPENROUTER_BASE_URL__", OPENROUTER_API_BASE_URL),
         )
         .expect("seed config file");
 
@@ -12056,7 +12058,8 @@ mod tests {
       },
     ],
   },
-}"#.replace("__OPENAI_BASE_URL__", OPENAI_API_BASE_URL),
+}"#.replace("__OPENAI_BASE_URL__", OPENAI_API_BASE_URL)
+            .replace("__OPENROUTER_BASE_URL__", OPENROUTER_API_BASE_URL),
         )
         .expect("seed config file");
 
